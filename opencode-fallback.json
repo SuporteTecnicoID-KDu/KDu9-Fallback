@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "aviso": true,
+  "blocked": [
+    "opencode/nemotron-3.5-lightning-free",
+    "opencode/nemotron-3.5-super-vl-free"
+  ],
+  "chain": [
+    "opencode/big-pickle",
+    "opencode/deepseek-v4.1-flash-free",
+    "opencode/mimo-v2.6-flash-free",
+    "opencode/flint-40b-free",
+    "opencode/hy4-flash-free",
+    "opencode/iceman-free",
+    "opencode/subq-savant-1.4-free",
+    "opencode/seaglass-alpha-free",
+    "opencode/tidepool-alpha-free",
+    "opencode/tinsel-alpha-free"
+  ],
+  "ttlMinutes": 120,
+  "maxSwitches": 20,
+  "retryDelayMs": 5000,
+  "cooldownMinutes": 20,
+  "maxWaitMinutes": 15,
+  "avisoContexto": 150
+}
